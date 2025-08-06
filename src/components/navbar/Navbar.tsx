@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom"
+
 function Navbar() {
     return (
         <>
@@ -5,11 +7,11 @@ function Navbar() {
             			   bg-blue-600 text-white'>
             
                 <div className="container flex justify-between text-lg">
-                    Projeto Farmácia
+                    <Link to='/home' className="text-2xl font-bold">Projeto fámacia</Link>
 
-                    <div className='flex gap-16'>
-                        Lista Categoria
-                        Formulário Categoria
+                    <div className='flex gap-8'>
+                        <Link to='/categorias' className='hover:underline'>Categorias</Link>
+                        <Link to='/cadastrarcategoria' className='hover:underline'>Cadastrar Categoria</Link>
                     </div>
                 </div>
             </div>

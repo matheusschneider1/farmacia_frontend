@@ -14,7 +14,7 @@ function Home() {
 
                     <div className="flex justify-center ">
                         <img
-                            src="https://imgur.com/a/MTvd0xg.png"
+                            src="https://imgur.com/pLIruRI.png"
                             alt="Imagem Página Home"
                             className='w-2/3'
                         />
